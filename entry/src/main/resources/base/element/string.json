@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "智寓主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "智能宿舍场景编排与交互仿真"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "智寓"
+    }
+  ]
+}
