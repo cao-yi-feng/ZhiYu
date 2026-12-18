@@ -104,6 +104,23 @@
 - 应用被杀掉重进：设备状态、规则、历史日志全部还在，仿真步数归零；
 - 属性以 `v1|key=n:26.5;on=b:true` 的形式编码存储，值带 `n` / `b` / `s` 类型标记，避免布尔值取回来退化成字符串 `"true"`。
 
+### 2.7 操作录屏
+
+60 秒模拟器实录（`4x` 倍速运行中）：设备页全部 6 台，卧室空调在「制冷 24℃」与「已关闭」之间切换；切到卧室 / 客厅分组看顶灯、温湿度计、加湿器（档位 4）与人体感应（有人 / 无人）；规则页 3 条内置规则按 `P10 → P6 → P3` 排列，点「新建」打开规则编辑器，依次展开条件算子与动作模板两个下拉（未保存返回）；最后停在日志页，207 条记录按时间倒序滚动。已**去除背景音**，画面保持原始 810×1732、30 fps，体积 1.5 MB。
+
+<p align="center">
+  <video src="docs/demo/zhiyu-demo.mp4" poster="docs/screenshots/01-device-all-top.png" controls muted playsinline width="320"></video>
+</p>
+
+> GitHub 对 README 内嵌仓库内 mp4 的播放器支持不稳定。若上面的 `<video>` 没有出现或点不动，下面这张**静音动图**是同一段录屏（360 px 宽、0.7 MB），仓库页可直接播放：
+
+<p align="center">
+  <img src="docs/demo/zhiyu-demo.webp" width="300" alt="60 秒操作录屏动图预览（无声）：设备页 → 规则页 → 日志页" />
+</p>
+
+- 静音动图：`docs/demo/zhiyu-demo.webp`（360×770，0.7 MB）
+- 完整录像：`docs/demo/zhiyu-demo.mp4`（810×1732，30 fps，H.264，无音轨，1.5 MB），点 [zhiyu-demo.mp4](docs/demo/zhiyu-demo.mp4) 后在文件页点 **Download** 可看原画。
+
 ---
 
 ## 三、三个关键设计
